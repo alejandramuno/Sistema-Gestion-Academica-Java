@@ -1,0 +1,17 @@
+# Archivos compilados
+*.class
+
+# Carpetas de compilacion
+build/
+dist/
+
+# Archivos privados de NetBeans
+nbproject/private/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
